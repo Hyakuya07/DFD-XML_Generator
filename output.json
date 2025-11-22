@@ -1,0 +1,38 @@
+{
+  "DFD features": {
+    "external_entities": [
+      "Customers",
+      "Vendors",
+      "Stripe",
+      "Google SSO"
+    ],
+    "processes": [
+      "Login",
+      "Search Products",
+      "Checkout And Pay",
+      "Update Inventory"
+    ],
+    "data_stores": [
+      "Auth Database",
+      "Product Database",
+      "Order Database"
+    ],
+    "data_flows": [
+      "Customers → Login → Google SSO",
+      "Google SSO → Login → Customers",
+      "Customers → Login → Auth Database",
+      "Auth Database → Login → Customers",
+      "Customers → Search Products → Product Database",
+      "Product Database → Search Products → Customers",
+      "Customers → Checkout And Pay → Stripe",
+      "Stripe → Checkout And Pay → Customers",
+      "Customers → Checkout And Pay → Order Database",
+      "Vendors → Update Inventory → Product Database"
+    ],
+    "deployment": "AWS",
+    "piidata": [
+      "Credit Card",
+      "Customer Data"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "structured_input": {
+    "users": ["customers", "vendors", "web browser"],
+    "systempurpose": "Manage grocery orders, inventory, and payments",
+    "keyfeatures": "login, search products, checkout and pay",
+    "hostingenvironment": "AWS",
+    "sensitivedata": "credit card, customer data",
+    "thirdpartyservices": ["Stripe", "Google SSO"],
+    "accessmethods": ["web browser"],
+    "cybercontrols": ["authentication", "encryption", "logging"]
+  }
+}
